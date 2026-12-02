@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-02T20:25:16+00:00",
- "commit": "cdf1cb4",
- "commit_date": "2026-12-02T21:23:47+01:00",
+ "genere": "2026-12-02T22:13:45+00:00",
+ "commit": "2204a3e",
+ "commit_date": "2026-12-02T23:13:25+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -663,7 +663,7 @@
        "element": "com_courses",
        "folder": "",
        "client": 1,
-       "version": "1.22.0",
+       "version": "",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Formations",
@@ -677,7 +677,7 @@
        "element": "courses",
        "folder": "task",
        "client": 0,
-       "version": "1.22.0",
+       "version": "",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Tâche - Formations",
@@ -691,7 +691,7 @@
        "element": "courses",
        "folder": "user",
        "client": 0,
-       "version": "1.22.0",
+       "version": "",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Utilisateur - Formations",
@@ -705,11 +705,11 @@
        "element": "courses",
        "folder": "system",
        "client": 0,
-       "version": "1.22.0",
+       "version": "",
        "manifeste": "courses.xml",
        "noms": {
-        "fr-FR": "Système - Formations (fin de parcours, fermeture de JoomLMS)",
-        "en-GB": "System - Courses (path completion, JoomLMS closing)"
+        "fr-FR": "Système - Formations (fin de formation en ligne, fermeture de JoomLMS)",
+        "en-GB": "System - Courses (online training completion, JoomLMS closing)"
        },
        "dans_paquet": true
       },
@@ -719,7 +719,7 @@
        "element": "mod_courses_upcoming",
        "folder": "",
        "client": 0,
-       "version": "1.22.0",
+       "version": "",
        "manifeste": "mod_courses_upcoming.xml",
        "noms": {
         "fr-FR": "Formations – mes prochaines formations",
@@ -728,7 +728,7 @@
        "dans_paquet": true
       }
      ],
-     "en_cours": ""
+     "en_cours": "1.23.0"
     },
     {
      "dossier": "com_certgen",
