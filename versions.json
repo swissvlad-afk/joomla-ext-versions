@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-02T22:13:45+00:00",
- "commit": "2204a3e",
- "commit_date": "2026-12-02T23:13:25+01:00",
+ "genere": "2026-12-02T22:44:01+00:00",
+ "commit": "4d10991",
+ "commit_date": "2026-12-02T23:43:41+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -595,7 +595,7 @@
      "element": "pkg_sso",
      "folder": "",
      "client": 0,
-     "version": "1.0.0",
+     "version": "1.1.0",
      "manifeste": "pkg_sso.xml",
      "noms": {
       "fr-FR": "Connexion unique (paquet)",
@@ -611,7 +611,7 @@
        "element": "com_sso",
        "folder": "",
        "client": 1,
-       "version": "",
+       "version": "1.1.0",
        "manifeste": "sso.xml",
        "noms": {
         "fr-FR": "Connexion unique",
@@ -625,7 +625,7 @@
        "element": "sso",
        "folder": "system",
        "client": 0,
-       "version": "",
+       "version": "1.1.0",
        "manifeste": "sso.xml",
        "noms": {
         "fr-FR": "Système - Connexion unique",
@@ -634,7 +634,7 @@
        "dans_paquet": true
       }
      ],
-     "en_cours": "1.1.0"
+     "en_cours": ""
     }
    ]
   },
