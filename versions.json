@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-06T19:34:43+00:00",
- "commit": "85c4630",
- "commit_date": "2026-12-06T20:34:26+01:00",
+ "genere": "2026-12-06T19:59:23+00:00",
+ "commit": "e0951bb",
+ "commit_date": "2026-12-06T20:59:06+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -308,7 +308,7 @@
      "element": "com_userimport",
      "folder": "",
      "client": 1,
-     "version": "1.1.0",
+     "version": "1.1.1",
      "manifeste": "userimport.xml",
      "noms": {
       "fr-FR": "Import d’utilisateurs",
