@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-06T13:57:21+00:00",
- "commit": "58b7137",
- "commit_date": "2026-12-06T14:55:57+01:00",
+ "genere": "2026-12-06T15:25:27+00:00",
+ "commit": "0d668c1",
+ "commit_date": "2026-12-06T16:25:13+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -965,81 +965,6 @@
      "en_cours": ""
     },
     {
-     "dossier": "pkg_docmannotify",
-     "type": "package",
-     "element": "pkg_docmannotify",
-     "folder": "",
-     "client": 0,
-     "version": "1.0.0",
-     "manifeste": "pkg_docmannotify.xml",
-     "noms": {
-      "fr-FR": "DOCman – Notifications par catégorie",
-      "en-GB": "DOCman – Category Notifications"
-     },
-     "cle": "pkg_docmannotify",
-     "sites": "",
-     "plus_maintenue": "oui",
-     "membres": [
-      {
-       "dossier": "com_docmannotify",
-       "type": "component",
-       "element": "com_docmannotify",
-       "folder": "",
-       "client": 1,
-       "version": "1.0.0",
-       "manifeste": "docmannotify.xml",
-       "noms": {
-        "fr-FR": "DOCman – Notifications",
-        "en-GB": "DOCman – Notifications"
-       },
-       "dans_paquet": true
-      },
-      {
-       "dossier": "plg_docman_docmannotify",
-       "type": "plugin",
-       "element": "docmannotify",
-       "folder": "docman",
-       "client": 0,
-       "version": "1.0.0",
-       "manifeste": "docmannotify.xml",
-       "noms": {
-        "fr-FR": "DOCman - Notifications par catégorie",
-        "en-GB": "DOCman - Category Notifications"
-       },
-       "dans_paquet": true
-      },
-      {
-       "dossier": "plg_files_docmannotify",
-       "type": "plugin",
-       "element": "docmannotify",
-       "folder": "files",
-       "client": 0,
-       "version": "1.0.0",
-       "manifeste": "docmannotify.xml",
-       "noms": {
-        "fr-FR": "Fichiers - DOCman Notifications par catégorie",
-        "en-GB": "Files - DOCman Category Notifications"
-       },
-       "dans_paquet": true
-      },
-      {
-       "dossier": "plg_task_docmannotify",
-       "type": "plugin",
-       "element": "docmannotify",
-       "folder": "task",
-       "client": 0,
-       "version": "1.0.0",
-       "manifeste": "docmannotify.xml",
-       "noms": {
-        "fr-FR": "Tâche - DOCman Notifications par catégorie",
-        "en-GB": "Task - DOCman Category Notifications"
-       },
-       "dans_paquet": true
-      }
-     ],
-     "en_cours": ""
-    },
-    {
      "dossier": "plg_system_jtguard",
      "type": "plugin",
      "element": "jtguard",
@@ -1052,24 +977,6 @@
       "en-GB": "System - Joomlatools Guard"
      },
      "cle": "plg_system_jtguard",
-     "sites": "",
-     "plus_maintenue": "",
-     "membres": [],
-     "en_cours": ""
-    },
-    {
-     "dossier": "plg_system_docmaninventory",
-     "type": "plugin",
-     "element": "docmaninventory",
-     "folder": "system",
-     "client": 0,
-     "version": "1.0.0",
-     "manifeste": "docmaninventory.xml",
-     "noms": {
-      "fr-FR": "Système - Inventaire DOCman",
-      "en-GB": "System - DOCman Inventory"
-     },
-     "cle": "plg_system_docmaninventory",
      "sites": "",
      "plus_maintenue": "",
      "membres": [],
@@ -1869,6 +1776,72 @@
    "motif": {
     "fr-FR": "Remplacé en pkg_crf 2.0.0 par plg_system_crfsecurity (groupe « system ») ; la 2.0.0 s’installe sur un site neuf seulement : un site qui le porte encore est en 1.x.",
     "en-GB": "Replaced in pkg_crf 2.0.0 by plg_system_crfsecurity (“system” group); 2.0.0 installs on a fresh site only: a site that still has it runs a 1.x."
+   }
+  },
+  {
+   "nom": "pkg_docmannotify",
+   "type": "package",
+   "element": "pkg_docmannotify",
+   "folder": "",
+   "client": 0,
+   "motif": {
+    "fr-FR": "Retiré du dépôt le 06.12.2026 (étape RT1, archive docs/archive/pkg_docmannotify/) : DOCman hors service sur les sites à comptes partagés, notifications reprises par DocVault ; plus maintenu depuis le 06.11.2026. À désinstaller : sa désinstallation supprime ses règles, à reprendre d’abord dans DocVault s’il y en a.",
+    "en-GB": "Removed from the repository on 06.12.2026 (step RT1, archive docs/archive/pkg_docmannotify/): DOCman out of service on the shared-account sites, notifications taken over by DocVault; unmaintained since 06.11.2026. Uninstall it: uninstalling deletes its rules, so take any over into DocVault first."
+   }
+  },
+  {
+   "nom": "com_docmannotify",
+   "type": "component",
+   "element": "com_docmannotify",
+   "folder": "",
+   "client": 1,
+   "motif": {
+    "fr-FR": "Retiré du dépôt le 06.12.2026 avec pkg_docmannotify (étape RT1) : notifications reprises par DocVault.",
+    "en-GB": "Removed from the repository on 06.12.2026 with pkg_docmannotify (step RT1): notifications taken over by DocVault."
+   }
+  },
+  {
+   "nom": "plg_docman_docmannotify",
+   "type": "plugin",
+   "element": "docmannotify",
+   "folder": "docman",
+   "client": 0,
+   "motif": {
+    "fr-FR": "Retiré du dépôt le 06.12.2026 avec pkg_docmannotify (étape RT1) : notifications reprises par DocVault.",
+    "en-GB": "Removed from the repository on 06.12.2026 with pkg_docmannotify (step RT1): notifications taken over by DocVault."
+   }
+  },
+  {
+   "nom": "plg_files_docmannotify",
+   "type": "plugin",
+   "element": "docmannotify",
+   "folder": "files",
+   "client": 0,
+   "motif": {
+    "fr-FR": "Retiré du dépôt le 06.12.2026 avec pkg_docmannotify (étape RT1) : notifications reprises par DocVault.",
+    "en-GB": "Removed from the repository on 06.12.2026 with pkg_docmannotify (step RT1): notifications taken over by DocVault."
+   }
+  },
+  {
+   "nom": "plg_task_docmannotify",
+   "type": "plugin",
+   "element": "docmannotify",
+   "folder": "task",
+   "client": 0,
+   "motif": {
+    "fr-FR": "Retiré du dépôt le 06.12.2026 avec pkg_docmannotify (étape RT1) : notifications reprises par DocVault.",
+    "en-GB": "Removed from the repository on 06.12.2026 with pkg_docmannotify (step RT1): notifications taken over by DocVault."
+   }
+  },
+  {
+   "nom": "plg_system_docmaninventory",
+   "type": "plugin",
+   "element": "docmaninventory",
+   "folder": "system",
+   "client": 0,
+   "motif": {
+    "fr-FR": "Retiré du dépôt le 06.12.2026 (étape RT1, archive docs/archive/plg_system_docmaninventory/) : DOCman hors service sur les sites à comptes partagés ; la reprise de DocVault fait sa propre analyse. À désinstaller ; supprimer aussi les rapports tmp/docman-inventory-*.md qu’il a écrits.",
+    "en-GB": "Removed from the repository on 06.12.2026 (step RT1, archive docs/archive/plg_system_docmaninventory/): DOCman out of service on the shared-account sites; the DocVault takeover runs its own analysis. Uninstall it; also delete the tmp/docman-inventory-*.md reports it wrote."
    }
   }
  ]
