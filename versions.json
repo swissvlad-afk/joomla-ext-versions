@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-06T23:20:18+00:00",
- "commit": "7a05e9b",
- "commit_date": "2026-12-07T00:18:30+01:00",
+ "genere": "2026-12-07T10:00:43+00:00",
+ "commit": "383b1c1",
+ "commit_date": "2026-12-07T11:00:23+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -167,7 +167,7 @@
      "element": "pkg_inscription",
      "folder": "",
      "client": 0,
-     "version": "1.5.3",
+     "version": "1.6.0",
      "manifeste": "pkg_inscription.xml",
      "noms": {
       "fr-FR": "Inscription par entité (paquet)",
@@ -183,7 +183,7 @@
        "element": "com_inscription",
        "folder": "",
        "client": 1,
-       "version": "1.5.3",
+       "version": "1.6.0",
        "manifeste": "inscription.xml",
        "noms": {
         "fr-FR": "Inscription par entité",
