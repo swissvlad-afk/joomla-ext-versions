@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-07T10:00:43+00:00",
- "commit": "383b1c1",
- "commit_date": "2026-12-07T11:00:23+01:00",
+ "genere": "2026-12-07T10:32:10+00:00",
+ "commit": "569b5bc",
+ "commit_date": "2026-12-07T11:31:51+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -736,7 +736,7 @@
      "element": "com_certgen",
      "folder": "",
      "client": 1,
-     "version": "2.9.0",
+     "version": "2.10.0",
      "manifeste": "certgen.xml",
      "noms": {
       "fr-FR": "Certificats",
