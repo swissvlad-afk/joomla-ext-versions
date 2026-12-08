@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-08T12:35:08+00:00",
- "commit": "81583ba",
- "commit_date": "2026-12-08T13:34:52+01:00",
+ "genere": "2026-12-08T12:45:08+00:00",
+ "commit": "c1b8068",
+ "commit_date": "2026-12-08T13:43:01+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -647,7 +647,7 @@
      "element": "pkg_courses",
      "folder": "",
      "client": 0,
-     "version": "1.30.0",
+     "version": "1.31.0",
      "manifeste": "pkg_courses.xml",
      "noms": {
       "fr-FR": "Formations",
@@ -663,7 +663,7 @@
        "element": "com_courses",
        "folder": "",
        "client": 1,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Formations",
@@ -677,7 +677,7 @@
        "element": "courses",
        "folder": "task",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Tâche - Formations",
@@ -691,7 +691,7 @@
        "element": "courses",
        "folder": "user",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Utilisateur - Formations",
@@ -705,7 +705,7 @@
        "element": "courses",
        "folder": "system",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Système - Formations (fin de formation en ligne, fermeture de JoomLMS)",
@@ -719,7 +719,7 @@
        "element": "mod_courses_upcoming",
        "folder": "",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "mod_courses_upcoming.xml",
        "noms": {
         "fr-FR": "Formations – mes prochaines formations",
@@ -1091,7 +1091,7 @@
      "element": "pkg_planning_acs",
      "folder": "",
      "client": 0,
-     "version": "1.17.0",
+     "version": "1.18.0",
      "manifeste": "pkg_planning_acs.xml",
      "noms": {
       "fr-FR": "Planning ACS",
@@ -1107,7 +1107,7 @@
        "element": "com_planning_acs",
        "folder": "",
        "client": 1,
-       "version": "1.17.0",
+       "version": "1.18.0",
        "manifeste": "planning_acs.xml",
        "noms": {
         "fr-FR": "Planning ACS",
@@ -1121,7 +1121,7 @@
        "element": "planningacs",
        "folder": "task",
        "client": 0,
-       "version": "1.17.0",
+       "version": "1.18.0",
        "manifeste": "planningacs.xml",
        "noms": {
         "fr-FR": "Tâche - Planning ACS",
