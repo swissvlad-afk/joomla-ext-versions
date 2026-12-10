@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-10T15:10:49+00:00",
- "commit": "1452dd3",
- "commit_date": "2026-12-10T16:10:23+01:00",
+ "genere": "2026-12-10T15:40:02+00:00",
+ "commit": "0b06233",
+ "commit_date": "2026-12-10T16:39:37+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1288,7 +1288,7 @@
      "element": "pkg_planning_sec",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "1.5.0",
      "manifeste": "pkg_planning_sec.xml",
      "noms": {
       "fr-FR": "Horaires du secrétariat",
@@ -1304,7 +1304,7 @@
        "element": "com_planning_sec",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "planning_sec.xml",
        "noms": {
         "fr-FR": "Horaires du secrétariat",
@@ -1318,7 +1318,7 @@
        "element": "mod_planning_sec_today",
        "folder": "",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "mod_planning_sec_today.xml",
        "noms": {
         "fr-FR": "Secrétariat aujourd’hui",
@@ -1332,7 +1332,7 @@
        "element": "planningsec",
        "folder": "task",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "planningsec.xml",
        "noms": {
         "fr-FR": "Tâche - Horaires du secrétariat",
