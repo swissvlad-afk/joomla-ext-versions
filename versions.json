@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-10T01:08:41+00:00",
- "commit": "58ead5c",
- "commit_date": "2026-12-10T02:06:25+01:00",
+ "genere": "2026-12-10T01:27:34+00:00",
+ "commit": "0ab2425",
+ "commit_date": "2026-12-10T02:27:16+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1337,6 +1337,39 @@
        "noms": {
         "fr-FR": "Tâche - Horaires du secrétariat",
         "en-GB": "Task - Secretariat hours"
+       },
+       "dans_paquet": true
+      }
+     ],
+     "en_cours": ""
+    },
+    {
+     "dossier": "pkg_accueil",
+     "type": "package",
+     "element": "pkg_accueil",
+     "folder": "",
+     "client": 0,
+     "version": "1.0.0",
+     "manifeste": "pkg_accueil.xml",
+     "noms": {
+      "fr-FR": "Ma journée",
+      "en-GB": "My day"
+     },
+     "cle": "pkg_accueil",
+     "sites": "",
+     "plus_maintenue": "",
+     "membres": [
+      {
+       "dossier": "com_accueil",
+       "type": "component",
+       "element": "com_accueil",
+       "folder": "",
+       "client": 1,
+       "version": "1.0.0",
+       "manifeste": "accueil.xml",
+       "noms": {
+        "fr-FR": "Ma journée",
+        "en-GB": "My day"
        },
        "dans_paquet": true
       }
