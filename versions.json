@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-11T22:36:57+00:00",
- "commit": "7a74b99",
- "commit_date": "2026-12-11T23:34:57+01:00",
+ "genere": "2026-12-11T22:41:44+00:00",
+ "commit": "fd5bc90",
+ "commit_date": "2026-12-11T23:39:31+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1152,7 +1152,7 @@
      "element": "pkg_planning_acs",
      "folder": "",
      "client": 0,
-     "version": "1.19.0",
+     "version": "1.20.0",
      "manifeste": "pkg_planning_acs.xml",
      "noms": {
       "fr-FR": "Planning ACS",
@@ -1168,7 +1168,7 @@
        "element": "com_planning_acs",
        "folder": "",
        "client": 1,
-       "version": "1.19.0",
+       "version": "1.20.0",
        "manifeste": "planning_acs.xml",
        "noms": {
         "fr-FR": "Planning ACS",
@@ -1182,7 +1182,7 @@
        "element": "planningacs",
        "folder": "task",
        "client": 0,
-       "version": "1.19.0",
+       "version": "1.20.0",
        "manifeste": "planningacs.xml",
        "noms": {
         "fr-FR": "Tâche - Planning ACS",
