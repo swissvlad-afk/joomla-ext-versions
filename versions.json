@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-11T17:09:44+00:00",
- "commit": "fd529da",
- "commit_date": "2026-12-11T18:07:33+01:00",
+ "genere": "2026-12-11T18:07:28+00:00",
+ "commit": "92f9840",
+ "commit_date": "2026-12-11T19:04:47+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -914,7 +914,7 @@
      "element": "pkg_docvault",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "1.5.0",
      "manifeste": "pkg_docvault.xml",
      "noms": {
       "fr-FR": "DocVault",
@@ -930,7 +930,7 @@
        "element": "com_docvault",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "DocVault",
@@ -944,7 +944,7 @@
        "element": "mod_docvault",
        "folder": "",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "mod_docvault.xml",
        "noms": {
         "fr-FR": "DocVault – Documents",
@@ -958,7 +958,7 @@
        "element": "docvault",
        "folder": "system",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Système - DocVault",
@@ -972,7 +972,7 @@
        "element": "docvault",
        "folder": "task",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Tâche - DocVault",
@@ -986,7 +986,7 @@
        "element": "docvault",
        "folder": "privacy",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Confidentialité - DocVault",
@@ -1000,7 +1000,7 @@
        "element": "docvault",
        "folder": "finder",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Recherche avancée - DocVault",
@@ -1014,7 +1014,7 @@
        "element": "docvault",
        "folder": "editors-xtd",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Bouton - DocVault",
