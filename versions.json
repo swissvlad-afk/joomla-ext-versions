@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-13T16:24:16+00:00",
- "commit": "78205b3",
- "commit_date": "2026-12-13T17:24:00+01:00",
+ "genere": "2026-12-13T16:39:43+00:00",
+ "commit": "2ffb993",
+ "commit_date": "2026-12-13T17:37:17+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1599,7 +1599,7 @@
      "element": "pkg_aide",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "1.5.0",
      "manifeste": "pkg_aide.xml",
      "noms": {
       "fr-FR": "Aide",
@@ -1615,7 +1615,7 @@
        "element": "com_aide",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "aide.xml",
        "noms": {
         "fr-FR": "Aide",
@@ -1629,7 +1629,7 @@
        "element": "mod_aide",
        "folder": "",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "mod_aide.xml",
        "noms": {
         "fr-FR": "Aide",
