@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-13T16:49:25+00:00",
- "commit": "f7660cb",
- "commit_date": "2026-12-13T17:47:31+01:00",
+ "genere": "2026-12-13T16:58:25+00:00",
+ "commit": "da63010",
+ "commit_date": "2026-12-13T17:56:11+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -815,7 +815,7 @@
      "element": "pkg_tutorat",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "1.5.0",
      "manifeste": "pkg_tutorat.xml",
      "noms": {
       "fr-FR": "Tutorat CC (paquet)",
@@ -831,7 +831,7 @@
        "element": "com_tutorat",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "tutorat.xml",
        "noms": {
         "fr-FR": "Tutorat CC",
@@ -845,7 +845,7 @@
        "element": "tutorat",
        "folder": "task",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "tutorat.xml",
        "noms": {
         "fr-FR": "Tâche - Tutorat",
