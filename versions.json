@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-13T19:53:11+00:00",
- "commit": "5176beb",
- "commit_date": "2026-12-13T20:52:54+01:00",
+ "genere": "2026-12-16T16:47:57+00:00",
+ "commit": "72d14c4",
+ "commit_date": "2026-12-16T17:47:41+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1757,6 +1757,44 @@
       }
      ],
      "en_cours": ""
+    }
+   ]
+  },
+  {
+   "nom": "Qualité et sécurité",
+   "entrees": [
+    {
+     "dossier": "pkg_incidents",
+     "type": "package",
+     "element": "pkg_incidents",
+     "folder": "",
+     "client": 0,
+     "version": "",
+     "manifeste": "pkg_incidents.xml",
+     "noms": {
+      "fr-FR": "pkg_incidents",
+      "en-GB": "pkg_incidents"
+     },
+     "cle": "pkg_incidents",
+     "sites": "",
+     "plus_maintenue": "",
+     "membres": [
+      {
+       "dossier": "com_incidents",
+       "type": "component",
+       "element": "com_incidents",
+       "folder": "",
+       "client": 1,
+       "version": "",
+       "manifeste": "incidents.xml",
+       "noms": {
+        "fr-FR": "com_incidents",
+        "en-GB": "com_incidents"
+       },
+       "dans_paquet": true
+      }
+     ],
+     "en_cours": "1.0.0"
     }
    ]
   }
