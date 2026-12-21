@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-21T15:15:23+00:00",
- "commit": "e53f288",
- "commit_date": "2026-12-21T16:12:54+01:00",
+ "genere": "2026-12-21T16:20:42+00:00",
+ "commit": "aebefd8",
+ "commit_date": "2026-12-21T17:18:08+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1769,7 +1769,7 @@
      "element": "pkg_incidents",
      "folder": "",
      "client": 0,
-     "version": "1.0.0",
+     "version": "1.1.0",
      "manifeste": "pkg_incidents.xml",
      "noms": {
       "fr-FR": "Incidents",
@@ -1785,7 +1785,7 @@
        "element": "com_incidents",
        "folder": "",
        "client": 1,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "incidents.xml",
        "noms": {
         "fr-FR": "Incidents",
