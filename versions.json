@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-22T11:17:21+00:00",
- "commit": "bf81247",
- "commit_date": "2026-12-22T12:15:17+01:00",
+ "genere": "2026-12-22T13:12:49+00:00",
+ "commit": "3bbb7c0",
+ "commit_date": "2026-12-22T14:05:12+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1684,7 +1684,7 @@
      "element": "pkg_inventaires",
      "folder": "",
      "client": 0,
-     "version": "1.1.0",
+     "version": "1.2.0",
      "manifeste": "pkg_inventaires.xml",
      "noms": {
       "fr-FR": "Inventaires (paquet)",
@@ -1700,7 +1700,7 @@
        "element": "com_inventaires",
        "folder": "",
        "client": 1,
-       "version": "1.1.0",
+       "version": "1.2.0",
        "manifeste": "inventaires.xml",
        "noms": {
         "fr-FR": "Inventaires",
