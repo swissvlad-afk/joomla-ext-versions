@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-23T08:42:21+00:00",
- "commit": "d8b4d6f",
- "commit_date": "2026-12-23T09:41:58+01:00",
+ "genere": "2026-12-23T13:05:03+00:00",
+ "commit": "429a202",
+ "commit_date": "2026-12-23T14:04:37+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -200,7 +200,7 @@
      "element": "pkg_stepup",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "2.0.0",
      "manifeste": "pkg_stepup.xml",
      "noms": {
       "fr-FR": "Double authentification à la demande",
@@ -216,7 +216,7 @@
        "element": "hugstepup",
        "folder": "",
        "client": 0,
-       "version": "1.4.0",
+       "version": "2.0.0",
        "manifeste": "hugstepup.xml",
        "noms": {
         "fr-FR": "Bibliothèque HUG - Double authentification à la demande",
@@ -230,7 +230,7 @@
        "element": "stepup",
        "folder": "system",
        "client": 0,
-       "version": "1.4.0",
+       "version": "2.0.0",
        "manifeste": "stepup.xml",
        "noms": {
         "fr-FR": "Système - Double authentification à la demande",
@@ -244,7 +244,7 @@
        "element": "mod_stepup_opensite",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "2.0.0",
        "manifeste": "mod_stepup_opensite.xml",
        "noms": {
         "fr-FR": "Ouvrir le site connecté",
