@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-23T13:05:03+00:00",
- "commit": "429a202",
- "commit_date": "2026-12-23T14:04:37+01:00",
+ "genere": "2026-12-23T18:52:14+00:00",
+ "commit": "1f810f1",
+ "commit_date": "2026-12-23T19:51:42+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -120,7 +120,7 @@
      "element": "pkg_groupmanager",
      "folder": "",
      "client": 0,
-     "version": "1.7.0",
+     "version": "1.8.0",
      "manifeste": "pkg_groupmanager.xml",
      "noms": {
       "fr-FR": "Gestion des groupes (paquet)",
@@ -136,7 +136,7 @@
        "element": "com_groupmanager",
        "folder": "",
        "client": 1,
-       "version": "1.7.0",
+       "version": "1.8.0",
        "manifeste": "groupmanager.xml",
        "noms": {
         "fr-FR": "Gestion des groupes",
@@ -380,7 +380,7 @@
      "element": "pkg_accesslevelguard",
      "folder": "",
      "client": 0,
-     "version": "1.1.0",
+     "version": "1.2.0",
      "manifeste": "pkg_accesslevelguard.xml",
      "noms": {
       "fr-FR": "Garde des niveaux d’accès",
@@ -396,7 +396,7 @@
        "element": "accesslevelguard",
        "folder": "system",
        "client": 0,
-       "version": "1.1.0",
+       "version": "1.2.0",
        "manifeste": "accesslevelguard.xml",
        "noms": {
         "fr-FR": "Système - Garde des niveaux d’accès",
@@ -410,7 +410,7 @@
        "element": "com_accesslevelguard",
        "folder": "",
        "client": 1,
-       "version": "1.1.0",
+       "version": "1.2.0",
        "manifeste": "accesslevelguard.xml",
        "noms": {
         "fr-FR": "Groupes et niveaux",
@@ -506,7 +506,7 @@
      "element": "pkg_partage",
      "folder": "",
      "client": 0,
-     "version": "1.0.0",
+     "version": "1.1.0",
      "manifeste": "pkg_partage.xml",
      "noms": {
       "fr-FR": "Comptes partagés (paquet)",
@@ -522,7 +522,7 @@
        "element": "partage",
        "folder": "",
        "client": 0,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Bibliothèque - Comptes partagés (pilote)",
@@ -536,7 +536,7 @@
        "element": "com_partage",
        "folder": "",
        "client": 1,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Comptes partagés",
@@ -550,7 +550,7 @@
        "element": "partage",
        "folder": "system",
        "client": 0,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Système - Comptes partagés",
@@ -564,7 +564,7 @@
        "element": "partage",
        "folder": "console",
        "client": 0,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Console - Comptes partagés",
@@ -578,7 +578,7 @@
        "element": "partage",
        "folder": "task",
        "client": 0,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Tâche - Copie de secours des comptes partagés",
