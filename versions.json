@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-26T09:44:59+00:00",
- "commit": "2c6af6f",
- "commit_date": "2026-12-26T10:44:34+01:00",
+ "genere": "2026-12-26T10:21:53+00:00",
+ "commit": "6c52da8",
+ "commit_date": "2026-12-26T11:21:26+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1501,7 +1501,7 @@
      "element": "pkg_cardionet",
      "folder": "",
      "client": 0,
-     "version": "1.10.0",
+     "version": "1.11.0",
      "manifeste": "pkg_cardionet.xml",
      "noms": {
       "fr-FR": "CardioNET – template et menu",
@@ -1517,7 +1517,7 @@
        "element": "cardionet",
        "folder": "",
        "client": 0,
-       "version": "1.10.0",
+       "version": "1.11.0",
        "manifeste": "templateDetails.xml",
        "noms": {
         "fr-FR": "cardionet",
@@ -1545,7 +1545,7 @@
        "element": "mod_cardionetraccourcis",
        "folder": "",
        "client": 0,
-       "version": "1.0.0",
+       "version": "1.1.0",
        "manifeste": "mod_cardionetraccourcis.xml",
        "noms": {
         "fr-FR": "Raccourcis CardioNET",
