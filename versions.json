@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-26T11:59:46+00:00",
- "commit": "01de342",
- "commit_date": "2026-12-26T12:59:18+01:00",
+ "genere": "2026-12-26T15:47:06+00:00",
+ "commit": "5a6da51",
+ "commit_date": "2026-12-26T16:46:39+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1562,7 +1562,7 @@
      "element": "pkg_smurstages",
      "folder": "",
      "client": 0,
-     "version": "1.13.0",
+     "version": "1.13.1",
      "manifeste": "pkg_smurstages.xml",
      "noms": {
       "fr-FR": "Stages SMUR (paquet)",
@@ -1578,7 +1578,7 @@
        "element": "com_smurstages",
        "folder": "",
        "client": 1,
-       "version": "1.13.0",
+       "version": "1.13.1",
        "manifeste": "smurstages.xml",
        "noms": {
         "fr-FR": "Stages SMUR",
@@ -1592,7 +1592,7 @@
        "element": "smurstages",
        "folder": "webservices",
        "client": 0,
-       "version": "1.13.0",
+       "version": "1.13.1",
        "manifeste": "smurstages.xml",
        "noms": {
         "fr-FR": "Web Services - Stages SMUR",
