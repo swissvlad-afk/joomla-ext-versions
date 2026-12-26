@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-23T18:52:14+00:00",
- "commit": "1f810f1",
- "commit_date": "2026-12-23T19:51:42+01:00",
+ "genere": "2026-12-26T07:25:16+00:00",
+ "commit": "7db6426",
+ "commit_date": "2026-12-26T08:24:52+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -59,7 +59,7 @@
      "element": "pkg_dossiers",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "1.5.1",
      "manifeste": "pkg_dossiers.xml",
      "noms": {
       "fr-FR": "Dossiers administratifs (paquet)",
@@ -75,7 +75,7 @@
        "element": "com_dossiers",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "1.5.1",
        "manifeste": "dossiers.xml",
        "noms": {
         "fr-FR": "Dossiers administratifs",
@@ -375,12 +375,59 @@
      "en_cours": ""
     },
     {
+     "dossier": "pkg_cotisations",
+     "type": "package",
+     "element": "pkg_cotisations",
+     "folder": "",
+     "client": 0,
+     "version": "1.0.0",
+     "manifeste": "pkg_cotisations.xml",
+     "noms": {
+      "fr-FR": "Cotisations (paquet)",
+      "en-GB": "Membership fees (package)"
+     },
+     "cle": "pkg_cotisations",
+     "sites": "",
+     "plus_maintenue": "",
+     "membres": [
+      {
+       "dossier": "com_cotisations",
+       "type": "component",
+       "element": "com_cotisations",
+       "folder": "",
+       "client": 1,
+       "version": "1.0.0",
+       "manifeste": "cotisations.xml",
+       "noms": {
+        "fr-FR": "Cotisations",
+        "en-GB": "Membership fees"
+       },
+       "dans_paquet": true
+      },
+      {
+       "dossier": "plg_task_cotisations",
+       "type": "plugin",
+       "element": "cotisations",
+       "folder": "task",
+       "client": 0,
+       "version": "1.0.0",
+       "manifeste": "cotisations.xml",
+       "noms": {
+        "fr-FR": "Tâche - Cotisations",
+        "en-GB": "Task - Membership fees"
+       },
+       "dans_paquet": true
+      }
+     ],
+     "en_cours": ""
+    },
+    {
      "dossier": "pkg_accesslevelguard",
      "type": "package",
      "element": "pkg_accesslevelguard",
      "folder": "",
      "client": 0,
-     "version": "1.2.0",
+     "version": "1.2.1",
      "manifeste": "pkg_accesslevelguard.xml",
      "noms": {
       "fr-FR": "Garde des niveaux d’accès",
@@ -396,7 +443,7 @@
        "element": "accesslevelguard",
        "folder": "system",
        "client": 0,
-       "version": "1.2.0",
+       "version": "1.2.1",
        "manifeste": "accesslevelguard.xml",
        "noms": {
         "fr-FR": "Système - Garde des niveaux d’accès",
@@ -410,7 +457,7 @@
        "element": "com_accesslevelguard",
        "folder": "",
        "client": 1,
-       "version": "1.2.0",
+       "version": "1.2.1",
        "manifeste": "accesslevelguard.xml",
        "noms": {
         "fr-FR": "Groupes et niveaux",
@@ -1349,7 +1396,7 @@
      "element": "pkg_accueil",
      "folder": "",
      "client": 0,
-     "version": "1.1.0",
+     "version": "1.2.0",
      "manifeste": "pkg_accueil.xml",
      "noms": {
       "fr-FR": "Ma journée",
@@ -1365,7 +1412,7 @@
        "element": "com_accueil",
        "folder": "",
        "client": 1,
-       "version": "1.1.0",
+       "version": "1.2.0",
        "manifeste": "accueil.xml",
        "noms": {
         "fr-FR": "Ma journée",
