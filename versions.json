@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-26T20:56:04+00:00",
- "commit": "faabcca",
- "commit_date": "2026-12-26T21:55:38+01:00",
+ "genere": "2026-12-27T00:28:39+00:00",
+ "commit": "ff0df8d",
+ "commit_date": "2026-12-27T01:28:13+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1096,7 +1096,7 @@
      "element": "pkg_planning_amb",
      "folder": "",
      "client": 0,
-     "version": "1.30.0",
+     "version": "1.31.0",
      "manifeste": "pkg_planning_amb.xml",
      "noms": {
       "fr-FR": "Horaires ambulanciers SMUR",
@@ -1112,7 +1112,7 @@
        "element": "com_planning_amb",
        "folder": "",
        "client": 1,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "planning_amb.xml",
        "noms": {
         "fr-FR": "Horaires ambulanciers SMUR",
@@ -1126,7 +1126,7 @@
        "element": "planningamb",
        "folder": "task",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Tâche - Horaires ambulanciers SMUR",
@@ -1140,7 +1140,7 @@
        "element": "planningamb",
        "folder": "webservices",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Web Services - Horaires ambulanciers SMUR",
@@ -1154,7 +1154,7 @@
        "element": "planningamb",
        "folder": "courses",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Formations - Horaires ambulanciers SMUR",
@@ -1168,7 +1168,7 @@
        "element": "planningamb",
        "folder": "content",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Contenu - Horaires ambulanciers SMUR (DocVault)",
@@ -1182,7 +1182,7 @@
        "element": "mod_planning_amb_today",
        "folder": "",
        "client": 0,
-       "version": "1.30.0",
+       "version": "1.31.0",
        "manifeste": "mod_planning_amb_today.xml",
        "noms": {
         "fr-FR": "Horaires SMUR – en service aujourd’hui",
