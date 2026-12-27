@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-27T21:28:07+00:00",
- "commit": "808300b",
- "commit_date": "2026-12-27T22:27:42+01:00",
+ "genere": "2026-12-27T21:29:27+00:00",
+ "commit": "c07df26",
+ "commit_date": "2026-12-27T22:28:57+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1754,11 +1754,11 @@
      "element": "pkg_vitrine",
      "folder": "",
      "client": 0,
-     "version": "",
+     "version": "1.0.0",
      "manifeste": "pkg_vitrine.xml",
      "noms": {
-      "fr-FR": "pkg_vitrine",
-      "en-GB": "pkg_vitrine"
+      "fr-FR": "Vitrine",
+      "en-GB": "Vitrine"
      },
      "cle": "pkg_vitrine",
      "sites": "",
@@ -1770,16 +1770,16 @@
        "element": "vitrine",
        "folder": "",
        "client": 0,
-       "version": "",
+       "version": "1.0.0",
        "manifeste": "templateDetails.xml",
        "noms": {
-        "fr-FR": "vitrine",
-        "en-GB": "vitrine"
+        "fr-FR": "Vitrine",
+        "en-GB": "Vitrine"
        },
        "dans_paquet": true
       }
      ],
-     "en_cours": "1.0.0"
+     "en_cours": ""
     }
    ]
   },
