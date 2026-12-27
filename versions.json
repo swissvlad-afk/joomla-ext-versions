@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-27T20:27:58+00:00",
- "commit": "28500e6",
- "commit_date": "2026-12-27T21:27:34+01:00",
+ "genere": "2026-12-27T21:28:07+00:00",
+ "commit": "808300b",
+ "commit_date": "2026-12-27T22:27:42+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -909,7 +909,7 @@
      "element": "pkg_datepoll",
      "folder": "",
      "client": 0,
-     "version": "1.4.0",
+     "version": "1.5.0",
      "manifeste": "pkg_datepoll.xml",
      "noms": {
       "fr-FR": "Planificateur (sondages de dates)",
@@ -925,7 +925,7 @@
        "element": "com_datepoll",
        "folder": "",
        "client": 1,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "datepoll.xml",
        "noms": {
         "fr-FR": "Planificateur",
@@ -939,7 +939,7 @@
        "element": "datepoll",
        "folder": "task",
        "client": 0,
-       "version": "1.4.0",
+       "version": "1.5.0",
        "manifeste": "datepoll.xml",
        "noms": {
         "fr-FR": "Tâche - Planificateur",
