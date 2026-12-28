@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-28T15:42:08+00:00",
- "commit": "59a4ddf",
- "commit_date": "2026-12-28T16:41:35+01:00",
+ "genere": "2026-12-28T16:16:47+00:00",
+ "commit": "72bbfbc",
+ "commit_date": "2026-12-28T17:16:21+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -167,7 +167,7 @@
      "element": "pkg_inscription",
      "folder": "",
      "client": 0,
-     "version": "1.7.0",
+     "version": "1.8.0",
      "manifeste": "pkg_inscription.xml",
      "noms": {
       "fr-FR": "Inscription par entité (paquet)",
@@ -183,7 +183,7 @@
        "element": "com_inscription",
        "folder": "",
        "client": 1,
-       "version": "1.7.0",
+       "version": "1.8.0",
        "manifeste": "inscription.xml",
        "noms": {
         "fr-FR": "Inscription par entité",
@@ -844,7 +844,7 @@
      "element": "com_certgen",
      "folder": "",
      "client": 1,
-     "version": "2.10.0",
+     "version": "2.11.0",
      "manifeste": "certgen.xml",
      "noms": {
       "fr-FR": "Certificats",
