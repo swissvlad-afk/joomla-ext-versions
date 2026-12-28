@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-28T20:56:17+00:00",
- "commit": "7a9f393",
- "commit_date": "2026-12-28T21:55:48+01:00",
+ "genere": "2026-12-28T21:31:32+00:00",
+ "commit": "17d458c",
+ "commit_date": "2026-12-28T22:31:02+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -14,7 +14,7 @@
      "element": "cardionet",
      "folder": "",
      "client": 0,
-     "version": "3.0.1",
+     "version": "3.1.0",
      "manifeste": "cardionet.xml",
      "noms": {
       "fr-FR": "Bibliothèque CardioNet – comptes utilisateurs",
@@ -30,7 +30,7 @@
        "element": "cardionetmaintenance",
        "folder": "task",
        "client": 0,
-       "version": "3.0.1",
+       "version": "3.1.0",
        "manifeste": "cardionetmaintenance.xml",
        "noms": {
         "fr-FR": "Tâche - Maintenance CardioNet",
@@ -43,7 +43,7 @@
        "element": "cardionet",
        "folder": "system",
        "client": 0,
-       "version": "3.0.1",
+       "version": "3.1.0",
        "manifeste": "cardionet.xml",
        "noms": {
         "fr-FR": "Système - Réglages communs CardioNet",
@@ -1475,7 +1475,7 @@
      "element": "pkg_accueil",
      "folder": "",
      "client": 0,
-     "version": "1.5.0",
+     "version": "1.5.1",
      "manifeste": "pkg_accueil.xml",
      "noms": {
       "fr-FR": "Ma journée",
@@ -1491,7 +1491,7 @@
        "element": "com_accueil",
        "folder": "",
        "client": 1,
-       "version": "1.5.0",
+       "version": "1.5.1",
        "manifeste": "accueil.xml",
        "noms": {
         "fr-FR": "Ma journée",
@@ -1505,7 +1505,7 @@
        "element": "mod_accueil_compteur",
        "folder": "",
        "client": 0,
-       "version": "1.5.0",
+       "version": "1.5.1",
        "manifeste": "mod_accueil_compteur.xml",
        "noms": {
         "fr-FR": "Ma journée : compteur « À faire »",
