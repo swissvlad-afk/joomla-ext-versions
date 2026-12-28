@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-28T16:16:47+00:00",
- "commit": "72bbfbc",
- "commit_date": "2026-12-28T17:16:21+01:00",
+ "genere": "2026-12-28T16:21:11+00:00",
+ "commit": "13caada",
+ "commit_date": "2026-12-28T17:20:48+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1384,6 +1384,67 @@
        "noms": {
         "fr-FR": "Tâche - Horaires du secrétariat",
         "en-GB": "Task - Secretariat hours"
+       },
+       "dans_paquet": true
+      }
+     ],
+     "en_cours": ""
+    },
+    {
+     "dossier": "pkg_planning_med",
+     "type": "package",
+     "element": "pkg_planning_med",
+     "folder": "",
+     "client": 0,
+     "version": "1.0.0",
+     "manifeste": "pkg_planning_med.xml",
+     "noms": {
+      "fr-FR": "Planning des médecins SMUR",
+      "en-GB": "SMUR doctors' schedule"
+     },
+     "cle": "pkg_planning_med",
+     "sites": "",
+     "plus_maintenue": "",
+     "membres": [
+      {
+       "dossier": "com_planning_med",
+       "type": "component",
+       "element": "com_planning_med",
+       "folder": "",
+       "client": 1,
+       "version": "1.0.0",
+       "manifeste": "planning_med.xml",
+       "noms": {
+        "fr-FR": "Planning des médecins SMUR",
+        "en-GB": "SMUR doctors' schedule"
+       },
+       "dans_paquet": true
+      },
+      {
+       "dossier": "plg_content_planningmed",
+       "type": "plugin",
+       "element": "planningmed",
+       "folder": "content",
+       "client": 0,
+       "version": "1.0.0",
+       "manifeste": "planningmed.xml",
+       "noms": {
+        "fr-FR": "Contenu - Planning des médecins SMUR",
+        "en-GB": "Content - SMUR doctors' schedule"
+       },
+       "dans_paquet": true
+      },
+      {
+       "dossier": "plg_task_planningmed",
+       "type": "plugin",
+       "element": "planningmed",
+       "folder": "task",
+       "client": 0,
+       "version": "1.0.0",
+       "manifeste": "planningmed.xml",
+       "noms": {
+        "fr-FR": "Tâche - Planning des médecins SMUR",
+        "en-GB": "Task - SMUR doctors' schedule"
        },
        "dans_paquet": true
       }
