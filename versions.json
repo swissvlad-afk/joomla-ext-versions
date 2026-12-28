@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-28T17:35:58+00:00",
- "commit": "8a89b32",
- "commit_date": "2026-12-28T18:33:28+01:00",
+ "genere": "2026-12-28T19:00:53+00:00",
+ "commit": "ac60717",
+ "commit_date": "2026-12-28T20:00:27+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1457,7 +1457,7 @@
      "element": "pkg_accueil",
      "folder": "",
      "client": 0,
-     "version": "1.4.1",
+     "version": "1.5.0",
      "manifeste": "pkg_accueil.xml",
      "noms": {
       "fr-FR": "Ma journée",
@@ -1473,7 +1473,7 @@
        "element": "com_accueil",
        "folder": "",
        "client": 1,
-       "version": "1.4.1",
+       "version": "1.5.0",
        "manifeste": "accueil.xml",
        "noms": {
         "fr-FR": "Ma journée",
@@ -1487,7 +1487,7 @@
        "element": "mod_accueil_compteur",
        "folder": "",
        "client": 0,
-       "version": "1.4.1",
+       "version": "1.5.0",
        "manifeste": "mod_accueil_compteur.xml",
        "noms": {
         "fr-FR": "Ma journée : compteur « À faire »",
