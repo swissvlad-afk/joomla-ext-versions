@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-29T23:18:40+00:00",
- "commit": "cbdfa07",
- "commit_date": "2026-12-30T00:18:08+01:00",
+ "genere": "2026-12-29T23:24:24+00:00",
+ "commit": "be99981",
+ "commit_date": "2026-12-30T00:23:56+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -14,7 +14,7 @@
      "element": "cardionet",
      "folder": "",
      "client": 0,
-     "version": "3.2.0",
+     "version": "3.2.1",
      "manifeste": "cardionet.xml",
      "noms": {
       "fr-FR": "Bibliothèque CardioNet – comptes utilisateurs",
@@ -30,7 +30,7 @@
        "element": "cardionetmaintenance",
        "folder": "task",
        "client": 0,
-       "version": "3.2.0",
+       "version": "3.2.1",
        "manifeste": "cardionetmaintenance.xml",
        "noms": {
         "fr-FR": "Tâche - Maintenance CardioNet",
@@ -43,7 +43,7 @@
        "element": "cardionet",
        "folder": "system",
        "client": 0,
-       "version": "3.2.0",
+       "version": "3.2.1",
        "manifeste": "cardionet.xml",
        "noms": {
         "fr-FR": "Système - Réglages communs CardioNet",
@@ -1641,7 +1641,7 @@
      "element": "pkg_cardionet",
      "folder": "",
      "client": 0,
-     "version": "1.14.0",
+     "version": "1.14.1",
      "manifeste": "pkg_cardionet.xml",
      "noms": {
       "fr-FR": "CardioNET – template et menu",
@@ -1657,7 +1657,7 @@
        "element": "cardionet",
        "folder": "",
        "client": 0,
-       "version": "1.14.0",
+       "version": "1.14.1",
        "manifeste": "templateDetails.xml",
        "noms": {
         "fr-FR": "cardionet",
