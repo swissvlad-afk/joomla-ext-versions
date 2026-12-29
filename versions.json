@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-29T16:14:54+00:00",
- "commit": "497987d",
- "commit_date": "2026-12-29T17:14:23+01:00",
+ "genere": "2026-12-29T23:18:40+00:00",
+ "commit": "cbdfa07",
+ "commit_date": "2026-12-30T00:18:08+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -120,7 +120,7 @@
      "element": "pkg_groupmanager",
      "folder": "",
      "client": 0,
-     "version": "1.8.0",
+     "version": "1.8.1",
      "manifeste": "pkg_groupmanager.xml",
      "noms": {
       "fr-FR": "Gestion des groupes (paquet)",
@@ -136,7 +136,7 @@
        "element": "com_groupmanager",
        "folder": "",
        "client": 1,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "groupmanager.xml",
        "noms": {
         "fr-FR": "Gestion des groupes",
@@ -167,7 +167,7 @@
      "element": "pkg_inscription",
      "folder": "",
      "client": 0,
-     "version": "1.8.0",
+     "version": "1.8.1",
      "manifeste": "pkg_inscription.xml",
      "noms": {
       "fr-FR": "Inscription par entité (paquet)",
@@ -183,7 +183,7 @@
        "element": "com_inscription",
        "folder": "",
        "client": 1,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "inscription.xml",
        "noms": {
         "fr-FR": "Inscription par entité",
@@ -261,7 +261,7 @@
      "element": "pkg_switchuser",
      "folder": "",
      "client": 0,
-     "version": "1.2.0",
+     "version": "1.2.1",
      "manifeste": "pkg_switchuser.xml",
      "noms": {
       "fr-FR": "Connexion en tant que",
@@ -277,7 +277,7 @@
        "element": "com_switchuser",
        "folder": "",
        "client": 1,
-       "version": "1.2.0",
+       "version": "1.2.1",
        "manifeste": "switchuser.xml",
        "noms": {
         "fr-FR": "Connexion en tant que",
@@ -773,7 +773,7 @@
      "element": "pkg_courses",
      "folder": "",
      "client": 0,
-     "version": "1.36.0",
+     "version": "1.36.1",
      "manifeste": "pkg_courses.xml",
      "noms": {
       "fr-FR": "Formations",
@@ -789,7 +789,7 @@
        "element": "com_courses",
        "folder": "",
        "client": 1,
-       "version": "1.36.0",
+       "version": "1.36.1",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Formations",
@@ -803,7 +803,7 @@
        "element": "courses",
        "folder": "task",
        "client": 0,
-       "version": "1.36.0",
+       "version": "1.36.1",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Tâche - Formations",
@@ -817,7 +817,7 @@
        "element": "courses",
        "folder": "user",
        "client": 0,
-       "version": "1.36.0",
+       "version": "1.36.1",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Utilisateur - Formations",
@@ -831,7 +831,7 @@
        "element": "courses",
        "folder": "system",
        "client": 0,
-       "version": "1.36.0",
+       "version": "1.36.1",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Système - Formations (fin de formation en ligne, fermeture de JoomLMS)",
@@ -845,7 +845,7 @@
        "element": "mod_courses_upcoming",
        "folder": "",
        "client": 0,
-       "version": "1.36.0",
+       "version": "1.36.1",
        "manifeste": "mod_courses_upcoming.xml",
        "noms": {
         "fr-FR": "Formations – mes prochaines formations",
@@ -979,7 +979,7 @@
      "element": "pkg_docvault",
      "folder": "",
      "client": 0,
-     "version": "1.8.0",
+     "version": "1.8.1",
      "manifeste": "pkg_docvault.xml",
      "noms": {
       "fr-FR": "DocVault",
@@ -995,7 +995,7 @@
        "element": "com_docvault",
        "folder": "",
        "client": 1,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "DocVault",
@@ -1009,7 +1009,7 @@
        "element": "mod_docvault",
        "folder": "",
        "client": 0,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "mod_docvault.xml",
        "noms": {
         "fr-FR": "DocVault – Documents",
@@ -1023,7 +1023,7 @@
        "element": "docvault",
        "folder": "system",
        "client": 0,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Système - DocVault",
@@ -1037,7 +1037,7 @@
        "element": "docvault",
        "folder": "task",
        "client": 0,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Tâche - DocVault",
@@ -1051,7 +1051,7 @@
        "element": "docvault",
        "folder": "privacy",
        "client": 0,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Confidentialité - DocVault",
@@ -1065,7 +1065,7 @@
        "element": "docvault",
        "folder": "finder",
        "client": 0,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Recherche avancée - DocVault",
@@ -1079,7 +1079,7 @@
        "element": "docvault",
        "folder": "editors-xtd",
        "client": 0,
-       "version": "1.8.0",
+       "version": "1.8.1",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Bouton - DocVault",
@@ -1114,7 +1114,7 @@
      "element": "pkg_planning_amb",
      "folder": "",
      "client": 0,
-     "version": "1.31.1",
+     "version": "1.31.2",
      "manifeste": "pkg_planning_amb.xml",
      "noms": {
       "fr-FR": "Horaires ambulanciers SMUR",
@@ -1130,7 +1130,7 @@
        "element": "com_planning_amb",
        "folder": "",
        "client": 1,
-       "version": "1.31.1",
+       "version": "1.31.2",
        "manifeste": "planning_amb.xml",
        "noms": {
         "fr-FR": "Horaires ambulanciers SMUR",
@@ -1144,7 +1144,7 @@
        "element": "planningamb",
        "folder": "task",
        "client": 0,
-       "version": "1.31.1",
+       "version": "1.31.2",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Tâche - Horaires ambulanciers SMUR",
@@ -1158,7 +1158,7 @@
        "element": "planningamb",
        "folder": "webservices",
        "client": 0,
-       "version": "1.31.1",
+       "version": "1.31.2",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Web Services - Horaires ambulanciers SMUR",
@@ -1172,7 +1172,7 @@
        "element": "planningamb",
        "folder": "courses",
        "client": 0,
-       "version": "1.31.1",
+       "version": "1.31.2",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Formations - Horaires ambulanciers SMUR",
@@ -1186,7 +1186,7 @@
        "element": "planningamb",
        "folder": "content",
        "client": 0,
-       "version": "1.31.1",
+       "version": "1.31.2",
        "manifeste": "planningamb.xml",
        "noms": {
         "fr-FR": "Contenu - Horaires ambulanciers SMUR (DocVault)",
@@ -1200,7 +1200,7 @@
        "element": "mod_planning_amb_today",
        "folder": "",
        "client": 0,
-       "version": "1.31.1",
+       "version": "1.31.2",
        "manifeste": "mod_planning_amb_today.xml",
        "noms": {
         "fr-FR": "Horaires SMUR – en service aujourd’hui",
@@ -1217,7 +1217,7 @@
      "element": "pkg_planning_acs",
      "folder": "",
      "client": 0,
-     "version": "1.23.1",
+     "version": "1.23.2",
      "manifeste": "pkg_planning_acs.xml",
      "noms": {
       "fr-FR": "Planning ACS",
@@ -1233,7 +1233,7 @@
        "element": "com_planning_acs",
        "folder": "",
        "client": 1,
-       "version": "1.23.1",
+       "version": "1.23.2",
        "manifeste": "planning_acs.xml",
        "noms": {
         "fr-FR": "Planning ACS",
@@ -1247,7 +1247,7 @@
        "element": "planningacs",
        "folder": "task",
        "client": 0,
-       "version": "1.23.1",
+       "version": "1.23.2",
        "manifeste": "planningacs.xml",
        "noms": {
         "fr-FR": "Tâche - Planning ACS",
@@ -1264,7 +1264,7 @@
      "element": "pkg_planning_cadres",
      "folder": "",
      "client": 0,
-     "version": "1.24.0",
+     "version": "1.24.1",
      "manifeste": "pkg_planning_cadres.xml",
      "noms": {
       "fr-FR": "Planning des cadres",
@@ -1280,7 +1280,7 @@
        "element": "com_planning_cadres",
        "folder": "",
        "client": 1,
-       "version": "1.24.0",
+       "version": "1.24.1",
        "manifeste": "planning_cadres.xml",
        "noms": {
         "fr-FR": "Planning des cadres",
@@ -1294,7 +1294,7 @@
        "element": "planningcadres",
        "folder": "task",
        "client": 0,
-       "version": "1.24.0",
+       "version": "1.24.1",
        "manifeste": "planningcadres.xml",
        "noms": {
         "fr-FR": "Tâche - Planning des cadres",
@@ -1308,7 +1308,7 @@
        "element": "planningcadres",
        "folder": "webservices",
        "client": 0,
-       "version": "1.24.0",
+       "version": "1.24.1",
        "manifeste": "planningcadres.xml",
        "noms": {
         "fr-FR": "Services web - Planning des cadres",
@@ -1322,7 +1322,7 @@
        "element": "planningcadres",
        "folder": "courses",
        "client": 0,
-       "version": "1.24.0",
+       "version": "1.24.1",
        "manifeste": "planningcadres.xml",
        "noms": {
         "fr-FR": "Formations - Planning des cadres",
@@ -1336,7 +1336,7 @@
        "element": "mod_planning_cadres_oncall",
        "folder": "",
        "client": 0,
-       "version": "1.24.0",
+       "version": "1.24.1",
        "manifeste": "mod_planning_cadres_oncall.xml",
        "noms": {
         "fr-FR": "Planning des cadres - De garde",
@@ -1800,7 +1800,7 @@
      "element": "pkg_aide",
      "folder": "",
      "client": 0,
-     "version": "1.6.0",
+     "version": "1.6.1",
      "manifeste": "pkg_aide.xml",
      "noms": {
       "fr-FR": "Aide",
@@ -1816,7 +1816,7 @@
        "element": "com_aide",
        "folder": "",
        "client": 1,
-       "version": "1.6.0",
+       "version": "1.6.1",
        "manifeste": "aide.xml",
        "noms": {
         "fr-FR": "Aide",
@@ -1830,7 +1830,7 @@
        "element": "mod_aide",
        "folder": "",
        "client": 0,
-       "version": "1.6.0",
+       "version": "1.6.1",
        "manifeste": "mod_aide.xml",
        "noms": {
         "fr-FR": "Aide",
@@ -1918,7 +1918,7 @@
      "element": "pkg_inventaires",
      "folder": "",
      "client": 0,
-     "version": "1.2.0",
+     "version": "1.2.1",
      "manifeste": "pkg_inventaires.xml",
      "noms": {
       "fr-FR": "Inventaires (paquet)",
@@ -1934,7 +1934,7 @@
        "element": "com_inventaires",
        "folder": "",
        "client": 1,
-       "version": "1.2.0",
+       "version": "1.2.1",
        "manifeste": "inventaires.xml",
        "noms": {
         "fr-FR": "Inventaires",
