@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-28T23:32:01+00:00",
- "commit": "aa8922b",
- "commit_date": "2026-12-29T00:31:39+01:00",
+ "genere": "2026-12-29T00:04:38+00:00",
+ "commit": "85f05e5",
+ "commit_date": "2026-12-29T01:04:08+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1510,6 +1510,53 @@
        "noms": {
         "fr-FR": "Ma journée : compteur « À faire »",
         "en-GB": "My day: « To do » counter"
+       },
+       "dans_paquet": true
+      }
+     ],
+     "en_cours": ""
+    },
+    {
+     "dossier": "pkg_horsligne",
+     "type": "package",
+     "element": "pkg_horsligne",
+     "folder": "",
+     "client": 0,
+     "version": "1.0.0",
+     "manifeste": "pkg_horsligne.xml",
+     "noms": {
+      "fr-FR": "Hors ligne",
+      "en-GB": "Offline"
+     },
+     "cle": "pkg_horsligne",
+     "sites": "",
+     "plus_maintenue": "",
+     "membres": [
+      {
+       "dossier": "com_horsligne",
+       "type": "component",
+       "element": "com_horsligne",
+       "folder": "",
+       "client": 1,
+       "version": "1.0.0",
+       "manifeste": "horsligne.xml",
+       "noms": {
+        "fr-FR": "Hors ligne",
+        "en-GB": "Offline"
+       },
+       "dans_paquet": true
+      },
+      {
+       "dossier": "plg_system_horsligne",
+       "type": "plugin",
+       "element": "horsligne",
+       "folder": "system",
+       "client": 0,
+       "version": "1.0.0",
+       "manifeste": "horsligne.xml",
+       "noms": {
+        "fr-FR": "Système - Hors ligne",
+        "en-GB": "System - Offline"
        },
        "dans_paquet": true
       }
