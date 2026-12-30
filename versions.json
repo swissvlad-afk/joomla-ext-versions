@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-30T06:53:08+00:00",
- "commit": "69270d9",
- "commit_date": "2026-12-30T07:52:34+01:00",
+ "genere": "2026-12-30T10:48:22+00:00",
+ "commit": "aab3b18",
+ "commit_date": "2026-12-30T11:47:20+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -587,7 +587,7 @@
        "element": "partage",
        "folder": "",
        "client": 0,
-       "version": "1.1.0",
+       "version": "",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Bibliothèque - Comptes partagés (pilote)",
@@ -601,7 +601,7 @@
        "element": "com_partage",
        "folder": "",
        "client": 1,
-       "version": "1.1.0",
+       "version": "",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Comptes partagés",
@@ -615,7 +615,7 @@
        "element": "partage",
        "folder": "system",
        "client": 0,
-       "version": "1.1.0",
+       "version": "",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Système - Comptes partagés",
@@ -629,7 +629,7 @@
        "element": "partage",
        "folder": "console",
        "client": 0,
-       "version": "1.1.0",
+       "version": "",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Console - Comptes partagés",
@@ -643,7 +643,7 @@
        "element": "partage",
        "folder": "task",
        "client": 0,
-       "version": "1.1.0",
+       "version": "",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Tâche - Copie de secours des comptes partagés",
@@ -652,7 +652,7 @@
        "dans_paquet": true
       }
      ],
-     "en_cours": ""
+     "en_cours": "1.1.1"
     },
     {
      "dossier": "pkg_sso",
@@ -1641,7 +1641,7 @@
      "element": "pkg_cardionet",
      "folder": "",
      "client": 0,
-     "version": "1.14.1",
+     "version": "1.15.0",
      "manifeste": "pkg_cardionet.xml",
      "noms": {
       "fr-FR": "CardioNET – template et menu",
@@ -1657,7 +1657,7 @@
        "element": "cardionet",
        "folder": "",
        "client": 0,
-       "version": "1.14.1",
+       "version": "1.15.0",
        "manifeste": "templateDetails.xml",
        "noms": {
         "fr-FR": "cardionet",
