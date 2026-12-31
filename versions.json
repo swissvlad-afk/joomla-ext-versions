@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-31T14:46:13+00:00",
- "commit": "663dd32",
- "commit_date": "2026-12-31T15:45:09+01:00",
+ "genere": "2026-12-31T22:09:39+00:00",
+ "commit": "bd65fc4",
+ "commit_date": "2026-12-31T23:08:46+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -571,7 +571,7 @@
      "element": "pkg_partage",
      "folder": "",
      "client": 0,
-     "version": "1.1.0",
+     "version": "1.1.1",
      "manifeste": "pkg_partage.xml",
      "noms": {
       "fr-FR": "Comptes partagés (paquet)",
@@ -587,7 +587,7 @@
        "element": "partage",
        "folder": "",
        "client": 0,
-       "version": "",
+       "version": "1.1.1",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Bibliothèque - Comptes partagés (pilote)",
@@ -601,7 +601,7 @@
        "element": "com_partage",
        "folder": "",
        "client": 1,
-       "version": "",
+       "version": "1.1.1",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Comptes partagés",
@@ -615,7 +615,7 @@
        "element": "partage",
        "folder": "system",
        "client": 0,
-       "version": "",
+       "version": "1.1.1",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Système - Comptes partagés",
@@ -629,7 +629,7 @@
        "element": "partage",
        "folder": "console",
        "client": 0,
-       "version": "",
+       "version": "1.1.1",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Console - Comptes partagés",
@@ -643,7 +643,7 @@
        "element": "partage",
        "folder": "task",
        "client": 0,
-       "version": "",
+       "version": "1.1.1",
        "manifeste": "partage.xml",
        "noms": {
         "fr-FR": "Tâche - Copie de secours des comptes partagés",
@@ -652,7 +652,8 @@
        "dans_paquet": true
       }
      ],
-     "en_cours": "1.1.1"
+     "en_cours": "",
+     "hors_distribution": "oui"
     },
     {
      "dossier": "pkg_sso",
