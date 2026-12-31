@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-31T22:09:39+00:00",
- "commit": "bd65fc4",
- "commit_date": "2026-12-31T23:08:46+01:00",
+ "genere": "2026-12-31T22:16:31+00:00",
+ "commit": "84b866f",
+ "commit_date": "2026-12-31T23:15:34+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -774,7 +774,7 @@
      "element": "pkg_courses",
      "folder": "",
      "client": 0,
-     "version": "1.37.0",
+     "version": "1.38.0",
      "manifeste": "pkg_courses.xml",
      "noms": {
       "fr-FR": "Formations",
@@ -790,7 +790,7 @@
        "element": "com_courses",
        "folder": "",
        "client": 1,
-       "version": "1.37.0",
+       "version": "1.38.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Formations",
@@ -804,7 +804,7 @@
        "element": "courses",
        "folder": "task",
        "client": 0,
-       "version": "1.37.0",
+       "version": "1.38.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Tâche - Formations",
@@ -818,7 +818,7 @@
        "element": "courses",
        "folder": "user",
        "client": 0,
-       "version": "1.37.0",
+       "version": "1.38.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Utilisateur - Formations",
@@ -832,7 +832,7 @@
        "element": "courses",
        "folder": "system",
        "client": 0,
-       "version": "1.37.0",
+       "version": "1.38.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Système - Formations (fin de formation en ligne, fermeture de JoomLMS)",
@@ -846,7 +846,7 @@
        "element": "mod_courses_upcoming",
        "folder": "",
        "client": 0,
-       "version": "1.37.0",
+       "version": "1.38.0",
        "manifeste": "mod_courses_upcoming.xml",
        "noms": {
         "fr-FR": "Formations – mes prochaines formations",
