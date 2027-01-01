@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2027-01-01T15:24:04+00:00",
- "commit": "cd384f8",
- "commit_date": "2027-01-01T16:23:12+01:00",
+ "genere": "2027-01-01T22:27:10+00:00",
+ "commit": "ae66818",
+ "commit_date": "2027-01-01T23:26:17+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -863,7 +863,7 @@
      "element": "com_certgen",
      "folder": "",
      "client": 1,
-     "version": "2.11.1",
+     "version": "2.12.0",
      "manifeste": "certgen.xml",
      "noms": {
       "fr-FR": "Certificats",
@@ -872,7 +872,21 @@
      "cle": "com_certgen",
      "sites": "",
      "plus_maintenue": "",
-     "membres": [],
+     "membres": [
+      {
+       "dossier": "plg_privacy_certgen",
+       "type": "plugin",
+       "element": "certgen",
+       "folder": "privacy",
+       "client": 0,
+       "version": "2.12.0",
+       "manifeste": "certgen.xml",
+       "noms": {
+        "fr-FR": "Confidentialité - Certificats",
+        "en-GB": "Privacy - Certificates"
+       }
+      }
+     ],
      "en_cours": ""
     },
     {
