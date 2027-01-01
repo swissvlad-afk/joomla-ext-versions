@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2026-12-31T23:22:35+00:00",
- "commit": "95790ce",
- "commit_date": "2027-01-01T00:21:47+01:00",
+ "genere": "2027-01-01T02:38:16+00:00",
+ "commit": "dc76c17",
+ "commit_date": "2027-01-01T03:37:19+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -1265,7 +1265,7 @@
      "element": "pkg_planning_cadres",
      "folder": "",
      "client": 0,
-     "version": "1.24.1",
+     "version": "1.25.0",
      "manifeste": "pkg_planning_cadres.xml",
      "noms": {
       "fr-FR": "Planning des cadres",
@@ -1281,7 +1281,7 @@
        "element": "com_planning_cadres",
        "folder": "",
        "client": 1,
-       "version": "1.24.1",
+       "version": "1.25.0",
        "manifeste": "planning_cadres.xml",
        "noms": {
         "fr-FR": "Planning des cadres",
@@ -1295,7 +1295,7 @@
        "element": "planningcadres",
        "folder": "task",
        "client": 0,
-       "version": "1.24.1",
+       "version": "1.25.0",
        "manifeste": "planningcadres.xml",
        "noms": {
         "fr-FR": "Tâche - Planning des cadres",
@@ -1309,7 +1309,7 @@
        "element": "planningcadres",
        "folder": "webservices",
        "client": 0,
-       "version": "1.24.1",
+       "version": "1.25.0",
        "manifeste": "planningcadres.xml",
        "noms": {
         "fr-FR": "Services web - Planning des cadres",
@@ -1323,7 +1323,7 @@
        "element": "planningcadres",
        "folder": "courses",
        "client": 0,
-       "version": "1.24.1",
+       "version": "1.25.0",
        "manifeste": "planningcadres.xml",
        "noms": {
         "fr-FR": "Formations - Planning des cadres",
@@ -1337,7 +1337,7 @@
        "element": "mod_planning_cadres_oncall",
        "folder": "",
        "client": 0,
-       "version": "1.24.1",
+       "version": "1.25.0",
        "manifeste": "mod_planning_cadres_oncall.xml",
        "noms": {
         "fr-FR": "Planning des cadres - De garde",
