@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2027-01-01T02:38:16+00:00",
- "commit": "dc76c17",
- "commit_date": "2027-01-01T03:37:19+01:00",
+ "genere": "2027-01-01T10:39:58+00:00",
+ "commit": "9897969",
+ "commit_date": "2027-01-01T11:38:55+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -980,7 +980,7 @@
      "element": "pkg_docvault",
      "folder": "",
      "client": 0,
-     "version": "1.8.1",
+     "version": "1.9.0",
      "manifeste": "pkg_docvault.xml",
      "noms": {
       "fr-FR": "DocVault",
@@ -996,7 +996,7 @@
        "element": "com_docvault",
        "folder": "",
        "client": 1,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "DocVault",
@@ -1010,7 +1010,7 @@
        "element": "mod_docvault",
        "folder": "",
        "client": 0,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "mod_docvault.xml",
        "noms": {
         "fr-FR": "DocVault – Documents",
@@ -1024,7 +1024,7 @@
        "element": "docvault",
        "folder": "system",
        "client": 0,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Système - DocVault",
@@ -1038,7 +1038,7 @@
        "element": "docvault",
        "folder": "task",
        "client": 0,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Tâche - DocVault",
@@ -1052,7 +1052,7 @@
        "element": "docvault",
        "folder": "privacy",
        "client": 0,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Confidentialité - DocVault",
@@ -1066,7 +1066,7 @@
        "element": "docvault",
        "folder": "finder",
        "client": 0,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Recherche avancée - DocVault",
@@ -1080,7 +1080,7 @@
        "element": "docvault",
        "folder": "editors-xtd",
        "client": 0,
-       "version": "1.8.1",
+       "version": "1.9.0",
        "manifeste": "docvault.xml",
        "noms": {
         "fr-FR": "Bouton - DocVault",
