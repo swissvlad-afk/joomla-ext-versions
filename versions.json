@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2027-01-02T05:04:42+00:00",
- "commit": "3b21ca1",
- "commit_date": "2027-01-02T06:03:31+01:00",
+ "genere": "2027-01-02T07:28:31+00:00",
+ "commit": "9841191",
+ "commit_date": "2027-01-02T08:27:39+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -909,7 +909,7 @@
      "element": "pkg_tutorat",
      "folder": "",
      "client": 0,
-     "version": "1.5.0",
+     "version": "1.6.0",
      "manifeste": "pkg_tutorat.xml",
      "noms": {
       "fr-FR": "Tutorat CC (paquet)",
@@ -925,7 +925,7 @@
        "element": "com_tutorat",
        "folder": "",
        "client": 1,
-       "version": "1.5.0",
+       "version": "1.6.0",
        "manifeste": "tutorat.xml",
        "noms": {
         "fr-FR": "Tutorat CC",
@@ -939,11 +939,25 @@
        "element": "tutorat",
        "folder": "task",
        "client": 0,
-       "version": "1.5.0",
+       "version": "1.6.0",
        "manifeste": "tutorat.xml",
        "noms": {
         "fr-FR": "Tâche - Tutorat",
         "en-GB": "Task - Tutorat"
+       },
+       "dans_paquet": true
+      },
+      {
+       "dossier": "plg_privacy_tutorat",
+       "type": "plugin",
+       "element": "tutorat",
+       "folder": "privacy",
+       "client": 0,
+       "version": "1.6.0",
+       "manifeste": "tutorat.xml",
+       "noms": {
+        "fr-FR": "Confidentialité - Tutorat",
+        "en-GB": "Privacy - Tutoring"
        },
        "dans_paquet": true
       }
