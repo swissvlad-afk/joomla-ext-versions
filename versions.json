@@ -1,8 +1,8 @@
 {
  "format": 1,
- "genere": "2027-01-01T22:27:10+00:00",
- "commit": "ae66818",
- "commit_date": "2027-01-01T23:26:17+01:00",
+ "genere": "2027-01-02T05:04:42+00:00",
+ "commit": "3b21ca1",
+ "commit_date": "2027-01-02T06:03:31+01:00",
  "modifie": false,
  "groupes": [
   {
@@ -774,7 +774,7 @@
      "element": "pkg_courses",
      "folder": "",
      "client": 0,
-     "version": "1.38.0",
+     "version": "1.39.0",
      "manifeste": "pkg_courses.xml",
      "noms": {
       "fr-FR": "Formations",
@@ -790,7 +790,7 @@
        "element": "com_courses",
        "folder": "",
        "client": 1,
-       "version": "1.38.0",
+       "version": "1.39.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Formations",
@@ -804,7 +804,7 @@
        "element": "courses",
        "folder": "task",
        "client": 0,
-       "version": "1.38.0",
+       "version": "1.39.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Tâche - Formations",
@@ -818,7 +818,7 @@
        "element": "courses",
        "folder": "user",
        "client": 0,
-       "version": "1.38.0",
+       "version": "1.39.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Utilisateur - Formations",
@@ -832,11 +832,25 @@
        "element": "courses",
        "folder": "system",
        "client": 0,
-       "version": "1.38.0",
+       "version": "1.39.0",
        "manifeste": "courses.xml",
        "noms": {
         "fr-FR": "Système - Formations (fin de formation en ligne, fermeture de JoomLMS)",
         "en-GB": "System - Courses (online training completion, JoomLMS closing)"
+       },
+       "dans_paquet": true
+      },
+      {
+       "dossier": "plg_privacy_courses",
+       "type": "plugin",
+       "element": "courses",
+       "folder": "privacy",
+       "client": 0,
+       "version": "1.39.0",
+       "manifeste": "courses.xml",
+       "noms": {
+        "fr-FR": "Confidentialité - Formations",
+        "en-GB": "Privacy - Trainings"
        },
        "dans_paquet": true
       },
@@ -846,7 +860,7 @@
        "element": "mod_courses_upcoming",
        "folder": "",
        "client": 0,
-       "version": "1.38.0",
+       "version": "1.39.0",
        "manifeste": "mod_courses_upcoming.xml",
        "noms": {
         "fr-FR": "Formations – mes prochaines formations",
